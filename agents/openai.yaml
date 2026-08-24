@@ -1,0 +1,3 @@
+interface:
+  display_name: "SwiftUI iPad Editors"
+  short_description: "Adapt stateful SwiftUI editors for iPad safely"
